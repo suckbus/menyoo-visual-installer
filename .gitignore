@@ -1,0 +1,19 @@
+# Python / build
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+*.bak
+
+# App runtime data
+MenyooDX12InstallerData/
+*.installer-backup-*
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
